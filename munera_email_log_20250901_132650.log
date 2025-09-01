@@ -1,0 +1,4 @@
+2025-09-01 13:26:51,291 - INFO - Using columns - Institute: 'Institute Name', Email: 'Email'
+2025-09-01 13:26:51,533 - INFO - Brochure attached for Sagar Singh Rawat
+2025-09-01 13:26:54,457 - ERROR - Failed to send email to Sagar Singh Rawat (officialsagar2709@gmail.com): (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials 98e67ed59e1d1-329a3d672fesm1185339a91.5 - gsmtp')
+2025-09-01 13:26:54,457 - INFO - Email sending completed. Success: 0, Failed: 1
